@@ -21,7 +21,7 @@
 
 ## About
 
-**Orrery** is a Windows desktop app for managing Minecraft schematics and world saves. It indexes every .minecraft directory on your PC and brings all .litematic, .schem and .schematic files and world saves into a single list — with 3D previews, block composition stats, player profile cards, a detailed world overview, duplicate detection, one-click packaging, trash-safe backups and built-in auto-update.
+**Orrery** is a Windows desktop app for managing Minecraft schematics and world saves. It indexes every `.minecraft` directory on your PC and brings all `.litematic`, `.schem` and `.schematic` files and world saves into a single list — with 3D previews, block composition stats, player profile cards, a detailed world overview, duplicate detection, one-click packaging, trash-safe backups and built-in auto-update.
 
 - **Schematics** — 3D preview rendered with real block colours, block composition stats and thumbnails; opens in a straight-on default view
 - **World saves** — player cards with 3D skins and capes, world overview (seed, spawn, dimensions, entities, biomes, progress, health), custom save icons, launch straight into a save
