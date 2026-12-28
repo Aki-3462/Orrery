@@ -19,6 +19,16 @@
 
 ![Orrery 主界面 — 结构投影三维预览](docs/screenshot-main.png)
 
+## About
+
+**Orrery** is a Windows desktop app for managing Minecraft schematics and world saves. It indexes every .minecraft directory on your PC and brings all .litematic, .schem and .schematic files and world saves into a single list — with 3D previews, block composition stats, player profile cards, a detailed world overview, duplicate detection, one-click packaging, trash-safe backups and built-in auto-update.
+
+- **Schematics** — 3D preview rendered with real block colours, block composition stats and thumbnails; opens in a straight-on default view
+- **World saves** — player cards with 3D skins and capes, world overview (seed, spawn, dimensions, entities, biomes, progress, health), custom save icons, launch straight into a save
+- **Maintenance** — duplicate detection, one-click ZIP packaging, rename / copy / move, protection against accidental deletion
+
+Downloads are on the [Releases](https://github.com/Aki-3462/Orrery/releases/latest) page. Requires Windows 10 / 11 (64-bit).
+
 ## 简介
 
 Orrery 是一款面向 Windows 的 Minecraft 结构投影与世界存档管理器。它会把多个 `.minecraft` 目录下的存档和各版本的投影文件汇总到同一份索引里，不用再在资源管理器里逐个版本翻找。
