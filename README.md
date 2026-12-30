@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Minecraft 结构投影与世界存档管理器</b><br />
-  把散落在各个版本、各个磁盘里的投影文件与存档集中到一处，在同一张表里完成检索、预览、整理和打包。
+  把电脑上不同版本、不同盘里的投影和存档扫到一起，看预览、查方块、整理、打包，都在同一个窗口里完成。
 </p>
 
 <p align="center">
@@ -21,58 +21,62 @@
 
 ## About
 
-**Orrery** is a Windows desktop app for managing Minecraft schematics and world saves. It indexes every `.minecraft` directory on your PC and brings all `.litematic`, `.schem` and `.schematic` files and world saves into a single list — with 3D previews, block composition stats, player profile cards, a detailed world overview, duplicate detection, one-click packaging, trash-safe backups and built-in auto-update.
+Orrery is a Windows desktop app for Minecraft schematics and world saves. Point it at your `.minecraft` folders — more than one is fine — and it lists every `.litematic`, `.schem`, `.schematic` and save it can find, so you don't have to dig through each version folder by hand.
 
-- **Schematics** — 3D preview rendered with real block colours, block composition stats and thumbnails; opens in a straight-on default view
-- **World saves** — player cards with 3D skins and capes, world overview (seed, spawn, dimensions, entities, biomes, progress, health), custom save icons, launch straight into a save
-- **Maintenance** — duplicate detection, one-click ZIP packaging, rename / copy / move, protection against accidental deletion
+Schematics get a 3D preview coloured with the game's own block textures, plus block stats and a thumbnail. Saves get a world overview (seed, spawn, dimensions, entities, biomes, progress, health), a world map, player cards with 3D skins and capes, custom icons and a launch-into-save button. Also included: duplicate detection, ZIP packaging, rename / copy / move, a backup taken before anything is deleted, and auto-update.
 
-Downloads are on the [Releases](https://github.com/Aki-3462/Orrery/releases/latest) page. Requires Windows 10 / 11 (64-bit).
+Download from the [Releases](https://github.com/Aki-3462/Orrery/releases/latest) page. Windows 10 / 11 (64-bit).
 
 ## 简介
 
-Orrery 是一款面向 Windows 的 Minecraft 结构投影与世界存档管理器。它会把多个 `.minecraft` 目录下的存档和各版本的投影文件汇总到同一份索引里，不用再在资源管理器里逐个版本翻找。
+Orrery 是一个 Windows 上的 Minecraft 投影和存档管理工具。填好 `.minecraft` 文件夹（可以填多个），它会把里面各版本的投影和存档扫出来，放在同一张表里，省得自己一个版本一个版本地翻文件夹。
 
-- **结构投影**：3D 预览、方块构成统计、缩略图，支持 `.litematic`、`.schem`、`.schematic`
-- **世界存档**：玩家档案卡、九项世界概况、存档图标、一键启动并载入
-- **整理维护**：重复项检测、一键打包、重命名 / 复制 / 移动、防误删保护
+投影支持 `.litematic`、`.schem`、`.schematic` 三种格式，能看 3D 预览和方块构成；存档能看世界概况、世界地图和玩家列表，也能直接启动并载入。
+
+- 结构投影：3D 预览（标准 / 精细、可剖视）、方块构成、缩略图、自定义图标
+- 世界存档：九项世界概况、世界地图（可加标点）、玩家列表、存档图标、启动并载入
+- 整理维护：搜索、排序、分类、收藏、重命名 / 复制 / 移动、重复项检测、一键打包、防误删保护
+- 界面与更新：浅色 / 深色、15 套主题色（其中 6 套隐藏）、自定义背景、在线更新
 
 ## 功能特性
 
 ### 结构投影
 
-- 统一索引多个 Minecraft 根目录下的 `schematics/`，以及任意「附加投影目录」
-- 支持 `.litematic`（Litematica）、`.schem`（Sponge）、`.schematic`（WorldEdit / MCEdit）三种常见格式
-- **3D 预览**：默认正对建筑（略微俯视）并自动铺满预览框；拖动旋转、滚轮缩放、双击复位；方块面数过多时自动简化，保证拖动流畅
-- **真实配色**：预览颜色取自本机游戏本体的方块纹理，26.4 新增的方块也能正确着色
-- **方块构成**：按中文名称统计每种方块的数量与占比
-- **缩略图**：列表里直接显示每个投影的预览图
+- 扫描每个 Minecraft 根目录下的 `schematics/`，也可以另外填「附加投影目录」
+- 支持 `.litematic`（Litematica）、`.schem`（Sponge）、`.schematic`（WorldEdit / MCEdit）
+- 3D 预览：默认正对建筑、略微俯视，自动撑满预览框；拖动旋转、滚轮缩放、双击复位；方块面数多时自动简化
+- 「精细」预览：读客户端 jar 里的模型贴图，用 WebGL 画真实材质；还能开「剖视」切掉靠近镜头的一侧，看建筑内部
+- 预览颜色取自本机游戏文件里的方块贴图，26.4 新增的方块也能上色
+- 方块构成：按中文名统计每种方块的数量和占比
+- 缩略图：列表里直接显示每个投影的预览图
+- 更换图标：把预览转到想要的角度当图标，也可以上传图片
+- 元数据：分类、标签、收藏、备注，存在 `mcvault_data.json`
 
 ### 世界存档
 
-- **玩家列表**：以档案卡片的方式轮播存档里的玩家，可拖动切换；3D 皮肤自动区分经典 / 纤细模型，支持披风显示，卡片底部显示游玩时间与经验等级；模型会呼吸、披风会飘，点一下角色会随机做一个动作（挥手 / 欢呼 / 点头 / 转圈），背后光晕取自皮肤主色
-- **世界概况**：世界概况、世界设置（种子 / 模式 / 难度 / 出生点）、世界规模（各维度区块数 / 世界边界）、玩家信息、资源统计、实体统计、生物群系、游戏进度、存档健康，共九项
-- **更换图标**：内置 13 枚图标，也可以选择本地图片，自动处理为 64×64 写回存档
-- **启动并载入**：配置 PCL 的 `LatestLaunch.bat` 后，可直接把选中的存档带进游戏
+- 玩家列表：存档里的玩家做成卡牌，可以拖动切换；3D 皮肤自动区分经典 / 纤细模型，能显示披风；卡牌下方是游玩时间和经验等级；模型会呼吸、披风会飘，点一下角色随机做个小动作（挥手 / 欢呼 / 点头 / 转圈），背后光晕取自皮肤主色
+- 世界概况：世界概况、世界设置（种子 / 模式 / 难度 / 出生点）、世界规模（各维度区块数 / 世界边界）、玩家信息、资源统计、实体统计、生物群系、游戏进度、存档健康
+- 世界地图：读存档 region 里的 `.mca` 文件画地表，按 主世界 / 下界 / 末地 分开看，支持全屏，能加标点
+- 更换图标：内置 13 枚图标，也可以选本地图片，自动裁成 64×64 写回存档
+- 启动并载入：填好 PCL 的 `LatestLaunch.bat` 后，可以把选中的存档直接带进游戏
 
 ### 整理与维护
 
-- 搜索（名称 / 适用版本）、排序（名称、大小、最近修改、类型、分类）、分类与收藏夹
-- 重命名、复制至、移动至，目标列表直接列出各版本的 `schematics/` 与 `saves/`
-- 移至回收站前自动备份到 `backup\`
-- **重复项检测**：按内容哈希分组，勾选后批量删除副本
-- **一键打包**：勾选需要导出的条目，打包成 ZIP 存到程序目录的 `打包\`
-- **防误删保护**（默认开启）：增量备份到 `保护\`；如果存档或投影所在的游戏版本被删除、丢失，可在「工具 → 保护与恢复」里一键恢复
+- 搜索（名称 / 适用版本）、排序（名称、大小、最近修改、类型、分类）、分类筛选、收藏夹
+- 重命名、复制至、移动至，目标直接列出各版本的 `schematics/` 与 `saves/`；移到回收站前会先备份到 `backup\`
+- 重复项检测：按内容哈希分组，勾选后批量删除副本
+- 一键打包：挑选要导出的条目，压成 ZIP 存到程序目录的 `打包\`
+- 防误删保护（默认开启）：增量备份到 `保护\`；如果存档或投影所在的游戏版本被删除、丢失，可以在「工具 → 保护与恢复」里还原
 
 ### 界面与更新
 
-- 暖白纸感浅色主题与暖调深色主题，启动时记住上次选择
-- 顶栏为 主页 / 工具 / 设置 / 更多 四个入口；搜索框可在「设置 → 外观」里单独开关
-- **主题色**：9 套常规主题色，深浅色各一套；另有 6 套隐藏配色（黑金 / 下界 / 末地 / 幽匿 / 钻石 / 樱花）在「设置 → 外观」里逐题解锁
-- **主画布背景**：纯色 / 纸张纹理 / 自定义图片（可调不透明度与模糊），都在「设置 → 外观」里
-- 列表与详情之间的分栏可以拖动（双击复位），窗口缩放时按比例自动调节
-- 键盘友好：`/` 聚焦搜索框，完整列表见「更多 → 帮助」与「更多 → Wiki」
-- **在线更新**：启动时静默检查，也可以在「设置 → 更新」手动更新；更新后第一次启动会弹出一次更新公告
+- 浅色是暖白纸张风，深色是一套暖调深色；下次启动记得上次的选择
+- 顶栏四个入口：主页 / 工具 / 设置 / 更多；帮助和 Wiki 收在「更多」里，顶栏搜索框可在「设置 → 外观」里关掉
+- 主题色 9 套，深浅色各一套；另有 6 套隐藏配色（黑金 / 下界 / 末地 / 幽匿 / 钻石 / 樱花），在「设置 → 外观」里逐题解锁
+- 主画布背景：纯色 / 纸张纹理 / 自定义图片（可调不透明度和模糊），都在「设置 → 外观」里
+- 列表和详情之间的分栏可以拖动（双击复位），窗口缩放时按比例跟着变
+- `/` 聚焦搜索框；快捷键列表在「更多 → 帮助」和「更多 → Wiki」里
+- 在线更新：启动时静默检查，也可以在「设置 → 更新」里手动检查；更新后第一次启动会弹出一次更新公告
 
 ## 界面预览
 
